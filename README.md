@@ -1,7 +1,7 @@
-<h1 align="center">Olá, eu sou o Gustavo Rizzon 👋</h1>
+<h1 align="center">Hi, I'm Gustavo Rizzon 👋</h1>
 
 <p align="center">
-  Desenvolvedor Java · Full Stack & Mobile · Engenharia de Software na UNIVATES · Lajeado, RS 🇧🇷
+  Java Developer · Full Stack & Mobile · Software Engineering student at UNIVATES · Lajeado, RS 🇧🇷
 </p>
 
 <p align="center">
@@ -10,59 +10,59 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
+### 🧑‍💻 About me
 
-Comecei com **Java** e lógica de programação e hoje construo sistemas completos: APIs com **Spring Boot**,
-microsserviços em várias linguagens e apps mobile com **React Native e Expo**, do banco de dados ao deploy.
+I started with **Java** and programming logic, and today I build complete systems: APIs with **Spring Boot**,
+microservices in several languages and mobile apps with **React Native and Expo**, from the database to deployment.
 
-- 🔭 Desenvolvendo o **MaisEduca** (app escolar em produção) e o **PokerLearn**
-- 🌱 Estudando arquitetura de software, TypeScript e Dart
-- 💼 **Desenvolvedor Java** na **[Interact Solutions](https://www.interactsolutions.com/)** (ago/2025 – atual)
+- 🔭 Building **MaisEduca** (a school app in production) and **PokerLearn**
+- 🌱 Learning software architecture, TypeScript and Dart
+- 💼 **Java Developer** at **[Interact Solutions](https://www.interactsolutions.com/)** (Aug 2025 – present)
 
 ---
 
-### 🚀 Projetos em destaque
+### 🚀 Featured projects
 
-#### 📱 [MaisEduca](https://github.com/GustavoRizzonKlein/MaisEduca) · [ver online](https://maiseduca-gamma.vercel.app)
-App de gestão escolar com perfis de **Direção, Professor, Apoio e Responsável**: chamada, agenda de atividades
-das crianças, relatórios, tickets e notificações push no Android, iOS e web.
+#### 📱 [MaisEduca](https://github.com/GustavoRizzonKlein/MaisEduca) · [live demo](https://maiseduca-gamma.vercel.app)
+School management app with **Principal, Teacher, Support Staff and Parent** roles: attendance, children's activity
+schedule, reports, tickets and push notifications on Android, iOS and web.
 `React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
 
 #### 🏥 [MedicalField](https://github.com/GustavoRizzonKlein/MedicalField)
-Prontuário médico **offline-first** para atendimento pré-hospitalar, em arquitetura de microsserviços:
-autenticação JWT, geração de relatórios em PDF e sincronização quando a conexão volta.
+**Offline-first** medical record for pre-hospital emergency care, built as microservices:
+JWT authentication, PDF care reports and data sync when the connection comes back.
 `Java` `Spring Boot` `Node.js` `Python` `FastAPI` `React` `Electron` `SQLite` `MySQL`
 
 #### 🃏 [PokerLearn](https://github.com/GustavoRizzonKlein/pokerlearn)
-Aprenda Texas Hold'em jogando contra IA com 3 níveis de dificuldade. Um treinador mostra sua chance de vencer,
-sugere a jogada e avalia cada decisão. Motor do jogo próprio, com simulação Monte Carlo e testes.
+Learn Texas Hold'em by playing against AI with 3 difficulty levels. A coach shows your odds of winning,
+suggests a move and rates every decision. Custom game engine with Monte Carlo simulation and tests.
 `React Native` `Expo` `TypeScript` `Jest`
 
 #### ⚽ [API Battle: Fifa API](https://github.com/GustavoRizzonKlein/API-Battle-)
-API REST de performance de jogadores com autenticação por bearer token, documentação Swagger e deploy com Docker.
+REST API for player performance stats with bearer token authentication, Swagger docs and Docker deployment.
 `Java 21` `Spring Boot` `JDBC` `MySQL` `Docker`
 
 <details>
-<summary><b>Mais projetos</b></summary>
+<summary><b>More projects</b></summary>
 <br />
 
-| Projeto | Descrição | Stack |
+| Project | Description | Stack |
 |---|---|---|
-| [MyFinance](https://github.com/GustavoRizzonKlein/MyFinance) | API para controle financeiro pessoal | Spring Boot · JPA · Spring Security · MySQL |
-| [Stockify](https://github.com/GustavoRizzonKlein/Stockfy) | Sistema desktop de estoque e pedidos de venda | Java · Swing · MySQL |
-| [MobileProject](https://github.com/GustavoRizzonKlein/MobileProject) | App Android de lembretes de medicação com histórico | Java · Android · Room |
-| [Sistema de Pedidos](https://github.com/GustavoRizzonKlein/Sistema-De-Pedidos) | Estudo de design patterns aplicados a pedidos e pagamentos | Java · Observer · Strategy |
-| [Currency Converter](https://github.com/GustavoRizzonKlein/Currency-Converter) | Conversor de moedas mobile | React Native · Expo |
-| [Sistema de Agendamento](https://github.com/GustavoRizzonKlein/-Sistema-de-Agendamento-em-Java) | Cadastro de pacientes e consultas com persistência em arquivos | Java · Swing |
-| [Site Carros](https://github.com/GustavoRizzonKlein/Site-Carros) | Meu primeiro site | HTML · CSS · JavaScript |
+| [MyFinance](https://github.com/GustavoRizzonKlein/MyFinance) | Personal finance management API | Spring Boot · JPA · Spring Security · MySQL |
+| [Stockify](https://github.com/GustavoRizzonKlein/Stockfy) | Desktop inventory and sales order system | Java · Swing · MySQL |
+| [MobileProject](https://github.com/GustavoRizzonKlein/MobileProject) | Android medication reminder app with history | Java · Android · Room |
+| [Order System](https://github.com/GustavoRizzonKlein/Sistema-De-Pedidos) | Design patterns applied to orders and payments | Java · Observer · Strategy |
+| [Currency Converter](https://github.com/GustavoRizzonKlein/Currency-Converter) | Mobile currency converter | React Native · Expo |
+| [Scheduling System](https://github.com/GustavoRizzonKlein/-Sistema-de-Agendamento-em-Java) | Patient and appointment management with file persistence | Java · Swing |
+| [Cars Website](https://github.com/GustavoRizzonKlein/Site-Carros) | My first website | HTML · CSS · JavaScript |
 
 </details>
 
 ---
 
-### 🛠️ Tecnologias
+### 🛠️ Tech stack
 
-**Linguagens**
+**Languages**
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -83,7 +83,7 @@ API REST de performance de jogadores com autenticação por bearer token, docume
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-**Back-end & Dados**
+**Back-end & Data**
 <p>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -94,7 +94,7 @@ API REST de performance de jogadores com autenticação por bearer token, docume
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-**DevOps & Ferramentas**
+**DevOps & Tools**
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
@@ -105,21 +105,21 @@ API REST de performance de jogadores com autenticação por bearer token, docume
 
 ---
 
-### 💼 Experiência
+### 💼 Experience
 
-- **Desenvolvedor Java**: [Interact Solutions](https://www.interactsolutions.com/) (ago/2025 – atual)
-- **Técnico de Suporte em TI**: Web Net Soluções em Informática (out/2024 – ago/2025)
+- **Java Developer**: [Interact Solutions](https://www.interactsolutions.com/) (Aug 2025 – present)
+- **IT Support Technician**: Web Net Soluções em Informática (Oct 2024 – Aug 2025)
 
-### 📚 Formação & Certificações
+### 📚 Education & Certifications
 
-- 🎓 **Engenharia de Software**: UNIVATES (em andamento)
-- ☕ **Java**: UNIVATES (abr/2024)
+- 🎓 **Bachelor's in Software Engineering**: UNIVATES (in progress)
+- ☕ **Java**: UNIVATES (Apr 2024)
 - 🟣 **Kotlin Experience**: Digital Innovation One (DIO)
 
-### 🌐 Idiomas
+### 🌐 Languages
 
-- 🇺🇸 Inglês: Avançado (Yázigi)
-- 🇪🇸 Espanhol: Intermediário
+- 🇺🇸 English: Advanced (Yázigi)
+- 🇪🇸 Spanish: Intermediate
 
 ---
 
