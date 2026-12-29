@@ -53,7 +53,6 @@ REST API for player performance stats with bearer token authentication, Swagger 
 
 | Project | Description | Stack |
 |---|---|---|
-| [MyFinance](https://github.com/GustavoRizzonKlein/MyFinance) | Personal finance management API | Spring Boot · JPA · Spring Security · MySQL |
 | [Stockify](https://github.com/GustavoRizzonKlein/Stockify) | Desktop inventory and sales order system | Java · Swing · MySQL |
 | [MedReminder](https://github.com/GustavoRizzonKlein/MedReminder) | Android medication reminder app with history | Java · Android · Room |
 | [Order System](https://github.com/GustavoRizzonKlein/Sistema-De-Pedidos) | Design patterns applied to orders and payments | Java · Observer · Strategy |
