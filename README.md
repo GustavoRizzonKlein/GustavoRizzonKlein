@@ -15,7 +15,7 @@
 I started with **Java** and programming logic, and today I build complete systems: APIs with **Spring Boot**,
 microservices in several languages and mobile apps with **React Native and Expo**, from the database to deployment.
 
-- 🔭 Building **MaisEduca** (a school app in production) and **PokerLearn**
+- 🔭 Building **MaisEduca** (a school app in production), **MeuBolso** and **PokerLearn**
 - 🌱 Learning software architecture, TypeScript and Dart
 - 💼 **Java Developer** at **[Interact Solutions](https://www.interactsolutions.com/)** (Aug 2025 – present)
 
@@ -37,6 +37,11 @@ JWT authentication, PDF care reports and data sync when the connection comes bac
 Learn Texas Hold'em by playing against AI with 3 difficulty levels. A coach shows your odds of winning,
 suggests a move and rates every decision. Custom game engine with Monte Carlo simulation and tests.
 `React Native` `Expo` `TypeScript` `Jest`
+
+#### 💰 [MeuBolso](https://github.com/GustavoRizzonKlein/MeuBolso) · [live demo](https://meubolso-seven.vercel.app)
+Personal finance web app: accounts, credit cards with statements, recurring bills, installments, category budgets
+and savings goals. Security-first: Row Level Security, Content Security Policy and automatic session timeout.
+`React Native Web` `Expo` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
 
 #### ⚽ [API Battle: Fifa API](https://github.com/GustavoRizzonKlein/API-Battle)
 REST API for player performance stats with bearer token authentication, Swagger docs and Docker deployment.
