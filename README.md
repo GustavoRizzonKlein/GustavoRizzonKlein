@@ -38,7 +38,7 @@ Learn Texas Hold'em by playing against AI with 3 difficulty levels. A coach show
 suggests a move and rates every decision. Custom game engine with Monte Carlo simulation and tests.
 `React Native` `Expo` `TypeScript` `Jest`
 
-#### ⚽ [API Battle: Fifa API](https://github.com/GustavoRizzonKlein/API-Battle-)
+#### ⚽ [API Battle: Fifa API](https://github.com/GustavoRizzonKlein/API-Battle)
 REST API for player performance stats with bearer token authentication, Swagger docs and Docker deployment.
 `Java 21` `Spring Boot` `JDBC` `MySQL` `Docker`
 
@@ -49,11 +49,11 @@ REST API for player performance stats with bearer token authentication, Swagger 
 | Project | Description | Stack |
 |---|---|---|
 | [MyFinance](https://github.com/GustavoRizzonKlein/MyFinance) | Personal finance management API | Spring Boot · JPA · Spring Security · MySQL |
-| [Stockify](https://github.com/GustavoRizzonKlein/Stockfy) | Desktop inventory and sales order system | Java · Swing · MySQL |
-| [MobileProject](https://github.com/GustavoRizzonKlein/MobileProject) | Android medication reminder app with history | Java · Android · Room |
+| [Stockify](https://github.com/GustavoRizzonKlein/Stockify) | Desktop inventory and sales order system | Java · Swing · MySQL |
+| [MedReminder](https://github.com/GustavoRizzonKlein/MedReminder) | Android medication reminder app with history | Java · Android · Room |
 | [Order System](https://github.com/GustavoRizzonKlein/Sistema-De-Pedidos) | Design patterns applied to orders and payments | Java · Observer · Strategy |
 | [Currency Converter](https://github.com/GustavoRizzonKlein/Currency-Converter) | Mobile currency converter | React Native · Expo |
-| [Scheduling System](https://github.com/GustavoRizzonKlein/-Sistema-de-Agendamento-em-Java) | Patient and appointment management with file persistence | Java · Swing |
+| [Scheduling System](https://github.com/GustavoRizzonKlein/Sistema-de-Agendamento-em-Java) | Patient and appointment management with file persistence | Java · Swing |
 | [Cars Website](https://github.com/GustavoRizzonKlein/Site-Carros) | My first website | HTML · CSS · JavaScript |
 
 </details>
